@@ -1,0 +1,170 @@
+______________________________________________________________________________________
+Doxing By: KetoprakBom911 Ft IndomieGorengSedap
+Team: Hacktivist Indonesia 
+______________________________________________________________________________________
+
+
+🔸 DATA 1
+┌─────────────────────────
+🆔 NIK: 3171070710670011
+{
+  status: 'success',
+  pesan: 'NIK valid',
+  data: {
+    nik: '3171070710670011',
+    kelamin: 'LAKI-LAKI',
+    lahir: '07/10/1967',
+    provinsi: 'DKI JAKARTA',
+    kotakab: 'KOTA ADM. JAKARTA PUSAT',
+    kecamatan: 'TANAH ABANG',
+    uniqcode: '0011',
+    tambahan: {
+      kodepos: '10210',
+      pasaran: 'Sabtu Pahing, 7 Oktober 1967',
+      usia: '57 Tahun 10 Bulan 20 Hari',
+      ultah: '1 Bulan 11 Hari Lagi',
+      zodiak: 'Libra'
+    }
+  }
+}
+👨‍👩‍👧‍👦 KK: 3171073011100017
+📛 Nama Lengkap: SUFMI DASCO AHMAD
+• Jenis Kelamin: 👨 LAKI-LAKI
+🏥 Tempat Lahir: BANDUNG
+🎂 Tanggal Lahir: 1967-10-07 (57 tahun)
+• Status: 💑 KAWIN
+🕌 Agama: ISLAM
+💼 Pekerjaan: ANGGOTA DPR RI
+🎓 Pendidikan: STRATA-II
+🩸 Gol. Darah: AB
+
+👨‍👩‍👧‍👦 KELUARGA:
+👨 Nama Ayah: DRS.AHMAD DAKYAN SU UD
+📋 Data Details:
+NIK/Passport: 3174010107380004
+Full Name: DRS.AHMAD DAKYAN SU UD
+Gender: L
+Birthday: 01|07|1938
+Address: JL. KOKAR NO. 48
+District: MENTENG DALAM 
+Region: Jakarta Selatan
+City: JAKSEL
+
+📋 Data Details:
+Full Name: DRS.AHMAD DAKYAN SU UD
+Gender: L
+District: TEBET
+Location: MENTENG DALAM
+Region: MENTENG DALAM
+Age: 86
+City: KOTA JAKARTA SELATAN
+State: DKI JAKARTA
+
+👩 Nama Ibu: SITI ROSDIAH YUSUF
+🏠 Hub. Keluarga: KEPALA KELUARGA
+
+📍 ALAMAT LENGKAP:
+🏠 Jalan: JL. DANAU BUYAN  F II / 70
+🏘️ RT/RW: 8/3
+🏘️ Desa/Kelurahan: BENDUNGAN HILIR
+🏛️ Kecamatan: TANAH ABANG
+🏙️ Kab/Kota: KOTA ADM. JAKARTA PUSAT
+🗺️ Provinsi: DKI JAKARTA
+└─────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DATABASE KENDARAAN SUFMI DASCO AHMAD:
+📋 Data Details:
+Full Name: SUFMI DASCO AHMAD
+Address: JL. DANAU BUYAN F II / 70 RT. 008 RW. 003 KEL. BENDUNGAN HILIR KEC. TANAH ABANG JAKARTA PUSAT
+AutoBrand: DAIHATSU
+AutoNumber: B9683PCG
+BPKB: K02683829
+Color: PUTIH||HITAM
+EngineNumber: MB71959
+NIK: 3171070710670011
+Type: S401RV-BMREJJ-HF
+VIN: MHKB3BA1JDK017758
+VehicleYear: 2013||1298
+🚙 DATA KENDARAAN
+🔢 Plat Nomor: B-9683-PCG
+🏭 Merk: DAIHATSU
+🚘 Type: S401RV-BMREJJ-HF
+📋 Model: BLIND VAN
+📅 Tahun Pembuatan: 2013
+⚙️ Isi Cylinder: 1298 cc
+⛽ Bahan Bakar: BENSIN
+🎨 Warna Kendaraan: PUTIH
+🏷️ Warna TNKB: HITAM
+🛞 Jumlah Roda: 4
+🔧 Jumlah Sumbu: 2
+🚗 Jenis Kendaraan: MB. BARANG
+
+👤 DATA PEMILIK
+👨‍💼 Nama Pemilik: SUFMI DASCO AHMAD
+🆔 NIK: 3171070710670011
+📱 No. HP: 081210220044
+📧 Email: bepi_dasco@yahoo.co.id
+💼 Pekerjaan: WIRASWASTA
+🏠 Alamat: JL. DANAU BUYAN F II / 70 RT. 008 RW. 003 KEL. BENDUNGAN HILIR KEC. TANAH ABANG JAKARTA PUSAT
+
+🔧 DATA TEKNIS
+🔗 No. Rangka: MHKB3BA1JDK017758
+⚙️ No. Mesin: MB71959
+
+📄 DOKUMEN KENDARAAN
+📘 No. BPKB: K02683829
+🧾 No. Faktur: D211-P000000918-13
+📅 Tanggal Faktur: 2013-07-23
+📝 Tanggal Daftar: 2013-07-25 10:20:59.000000
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 Data Details:
+Full Name: SUFMI DASCO AHMAD
+Address: JL.DANAU BUYAN F II/70 RT. 008 RW. 003 KEL. BENDUNGAN HILIR KEC. TANAH ABANG JAKARTA PUSAT
+AutoBrand: LAND ROVER
+AutoNumber: B710SDC
+BPKB: M07492345
+Color: HITAM METALIK||HITAM
+EngineNumber: 15031300485306PS
+NIK: 3171070710670011
+Type: RANGE ROVER SP3.0V6 AB AT
+VIN: SALWA2VE8FA622316
+VehicleYear: 2015||2995
+🚙 DATA KENDARAAN
+🔢 Plat Nomor: B-710-SDC
+🏭 Merk: LEXUS
+🚘 Type: LEXUS LS500H EXECUTIVE 4X2 A/T(GVF50R-AEVGH)
+📋 Model: SEDAN
+📅 Tahun Pembuatan: 2022
+⚙️ Isi Cylinder: 3456 cc
+⛽ Bahan Bakar: BENSIN
+🎨 Warna Kendaraan: HITAM METALIK
+🏷️ Warna TNKB: PUTIH
+🛞 Jumlah Roda: 4
+🔧 Jumlah Sumbu: 2
+🚗 Jenis Kendaraan: MB. PENUMPANG
+
+👤 DATA PEMILIK
+👨‍💼 Nama Pemilik: PT INDO BERSINAR UTAMA
+🆔 NIK: 2606230079692
+🏠 Alamat: SUDIRMAN 7.8 TWR LVL 16 UNIT 1&2 JEND SUDIRMAN KAV 7-8 KEL.KARETTENGSIN KEC. TANAH ABANG JAKARTA PUSAT
+
+🔧 DATA TEKNIS
+🔗 No. Rangka: JTHBYLFF8N5025011
+⚙️ No. Mesin: 8GR9566289
+
+📄 DOKUMEN KENDARAAN
+📘 No. BPKB: V08159801
+🧾 No. Faktur: 310-YLFF/013/2023
+📅 Tanggal Faktur: 2023-02-02
+📝 Tanggal Daftar: 2025-06-24 00:00:00.000000
+📅 Tanggal Daftar Pertama: 2025-06-24
+
+📊 INFORMASI TAMBAHAN
+📋 No. SRUT: SRUT/AJ.402/DJPD/TAM-00288316/2022
+📝 No. Form ABC: FA-011155/WBC.09/KPP.MP.03/M/2022
+🏛️ Kantor Bea Cukai: PATIMBAN
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
